@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "date": "2026-12-02",
+  "version": "vradarserver/standing-data dac8943ecfd7ebe57b188f222339841e260ede1f 2026-12-02",
+  "file": "routes-2026-12-02.tsv.gz",
+  "bytes": 2963121,
+  "sha256": "25fbb7389d9e3db38797eaac1d4ffe106c12acc4733b861c4a1c40b6446d6c7f",
+  "routes": 620796,
+  "airlines": 1510,
+  "licence": "CC0 1.0 (https://github.com/vradarserver/standing-data)"
+}
